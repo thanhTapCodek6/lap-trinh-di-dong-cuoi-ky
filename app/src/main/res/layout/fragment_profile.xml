@@ -1,0 +1,42 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="24dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:padding="16dp">
+        <TextView android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/bg_avatar" android:gravity="center" android:text="T" android:textSize="20sp" android:textColor="@color/white" />
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="@string/you" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/white" />
+        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_share" />
+        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:layout_marginStart="24dp" android:src="@drawable/ic_calendar" />
+        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:layout_marginStart="24dp" android:src="@drawable/ic_settings" />
+    </LinearLayout>
+    <Button
+        android:id="@+id/auth_sign_out"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginEnd="16dp"
+        android:text="@string/auth_sign_out" />
+    <com.google.android.material.tabs.TabLayout android:id="@+id/tabs" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/black" app:tabMode="scrollable" app:tabTextColor="@color/muted" app:tabSelectedTextColor="@color/white" app:tabIndicatorColor="@color/white" app:tabIndicatorFullWidth="false">
+        <com.google.android.material.tabs.TabItem android:text="@string/tab_overview" />
+        <com.google.android.material.tabs.TabItem android:text="@string/tab_exercises" />
+        <com.google.android.material.tabs.TabItem android:text="@string/tab_measure" />
+        <com.google.android.material.tabs.TabItem android:text="@string/tab_photos" />
+    </com.google.android.material.tabs.TabLayout>
+    <TextView android:id="@+id/empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="32dp" android:text="@string/no_data" android:visibility="gone" style="@style/Sub" />
+    <LinearLayout android:id="@+id/overview" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16dp" android:background="@drawable/bg_card_outline" android:orientation="vertical" android:padding="24dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sessions" style="@style/Sub" android:textSize="18sp" />
+            <TextView android:id="@+id/count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="32sp" android:textStyle="bold" android:textColor="@color/white" />
+            <TextView android:id="@+id/range" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Sub" android:textSize="15sp" />
+            <LinearLayout android:id="@+id/dots" android:layout_width="match_parent" android:layout_height="120dp" android:layout_marginTop="24dp" android:gravity="bottom" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:padding="16dp">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recovery" android:textSize="28sp" android:textStyle="bold" android:textColor="@color/white" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recovery_sub" style="@style/Sub" android:textSize="18sp" />
+            </LinearLayout>
+            <TextView android:layout_width="72dp" android:layout_height="72dp" android:background="@drawable/bg_ring" android:gravity="center" android:text="100%" android:textStyle="bold" android:textColor="@color/white" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/muscles" android:layout_width="match_parent" android:layout_height="wrap_content" android:clipToPadding="false" android:paddingHorizontal="16dp" />
+    </LinearLayout>
+</LinearLayout>
+</androidx.core.widget.NestedScrollView>

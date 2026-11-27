@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:padding="16dp">
+        <TextView android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/bg_avatar" android:gravity="center" android:text="T" android:textSize="20sp" android:textColor="@color/white" />
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="@string/library_title" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/white" />
+        <ImageView android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/ic_add" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16dp" android:paddingBottom="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="10dp" android:text="@string/tab_programs" style="@style/Chip" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="10dp" android:text="@string/chip_templates" style="@style/Chip" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/chip_moves" style="@style/Chip" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/line" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:padding="16dp">
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/recent" android:drawableStart="@drawable/ic_sort" android:drawableTint="@color/white" android:drawablePadding="8dp" android:textStyle="bold" android:textColor="@color/white" android:textSize="16sp" />
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_grid" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

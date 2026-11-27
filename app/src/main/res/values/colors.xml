@@ -1,0 +1,12 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="card">#FF1C1C1E</color>
+    <color name="line">#FF2A2A2C</color>
+    <color name="muted">#FF9A9AA0</color>
+    <color name="blue">#FF1E88E5</color>
+    <color name="green">#FF22C922</color>
+    <color name="orange">#FFFF9800</color>
+    <color name="pink">#FFE91E63</color>
+    <color name="search">#FF48484E</color>
+</resources>

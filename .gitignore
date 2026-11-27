@@ -1,0 +1,27 @@
+# Android Studio and Gradle outputs
+.gradle/
+.kotlin/
+.idea/
+*.iml
+build/
+captures/
+local.properties
+
+# Local Firebase configuration and tool output
+google-services.json
+.firebaserc
+.firebase/
+firebase-debug*.log
+firestore-debug*.log
+ui-debug*.log
+__pycache__/
+.env
+.env.*
+*service-account*.json
+*serviceAccount*.json
+
+# Local signing material and generated packages
+*.jks
+*.keystore
+*.apk
+*.aab

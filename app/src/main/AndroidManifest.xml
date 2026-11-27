@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:label="Lyfta" android:theme="@style/Theme.Lyfta">
+        <activity android:name=".AuthActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".OnboardingActivity" />
+        <activity android:name=".ExerciseListActivity" />
+        <activity android:name=".ExerciseDetailActivity" />
+        <activity android:name=".ProgramActivity" />
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".WorkoutActivity" android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>

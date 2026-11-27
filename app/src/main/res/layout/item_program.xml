@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="180dp" android:layout_height="wrap_content" android:layout_marginEnd="16dp" android:orientation="vertical">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="180dp">
+        <ImageView android:id="@+id/cover" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_image" android:clipToOutline="true" android:scaleType="centerCrop" />
+        <TextView android:id="@+id/image" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:padding="12dp" android:maxLines="3" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/white" android:shadowColor="#FF000000" android:shadowRadius="8" />
+        <TextView android:id="@+id/badge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10dp" android:background="@drawable/bg_fab" android:paddingHorizontal="10dp" android:paddingVertical="4dp" android:text="@string/top_picks" android:textSize="12sp" android:textColor="@color/black" />
+    </FrameLayout>
+    <TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:maxLines="2" android:ellipsize="end" android:textSize="17sp" android:textStyle="bold" android:textColor="@color/white" />
+    <TextView android:id="@+id/downloads" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Sub" android:textSize="15sp" />
+    <TextView android:id="@+id/rating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableStart="@drawable/ic_star" android:drawablePadding="6dp" android:drawableTint="@color/muted" style="@style/Sub" android:textSize="15sp" />
+</LinearLayout>

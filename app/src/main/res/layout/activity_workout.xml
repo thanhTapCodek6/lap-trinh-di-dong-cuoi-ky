@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:fitsSystemWindows="true" android:padding="16dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/new_workout" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/white" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <TextView android:id="@+id/log" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="16dp" android:text="@string/no_sets" style="@style/Sub" android:textSize="17sp" />
+    </ScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <ImageView android:id="@+id/thumb" android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/bg_image" android:clipToOutline="true" android:scaleType="centerCrop" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/pick" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Thêm bài tập" />
+    </LinearLayout>
+    <EditText android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/exercise" android:textColor="@color/white" android:textColorHint="@color/muted" android:inputType="text" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+        <EditText android:id="@+id/kg" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:hint="@string/kg" android:textColor="@color/white" android:textColorHint="@color/muted" android:inputType="number" />
+        <EditText android:id="@+id/reps" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:hint="@string/reps" android:textColor="@color/white" android:textColorHint="@color/muted" android:inputType="number" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/add" android:layout_width="match_parent" android:layout_height="56dp" android:text="@string/add_set" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/finish" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="match_parent" android:layout_height="56dp" android:text="@string/finish" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/cancel" style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent" android:layout_height="56dp" android:text="@string/cancel" />
+</LinearLayout>

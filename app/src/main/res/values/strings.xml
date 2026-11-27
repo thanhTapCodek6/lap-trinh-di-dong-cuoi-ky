@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Lyfta</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_explore">Khám phá</string>
+    <string name="nav_train">Tập luyện</string>
+    <string name="nav_library">Thư viện</string>
+    <string name="nav_you">Bạn</string>
+
+    <string name="weekly_summary">Tóm tắt hàng tuần của bạn</string>
+    <string name="see_more">Xem thêm</string>
+    <string name="sessions">Buổi tập</string>
+    <string name="duration">Thời lượng</string>
+    <string name="volume">Khối lượng</string>
+    <string name="ready_title">Sẵn sàng tập luyện chưa, Trong?</string>
+    <string name="ready_body">Hãy tiếp tục và thực hiện bài tập đầu tiên của bạn. Số liệu thống kê của bạn sẽ sẵn sàng khi bạn hoàn thành.</string>
+    <string name="start_caps">BẮT ĐẦU TẬP LUYỆN</string>
+    <string name="start_new">Bắt đầu tập luyện mới</string>
+    <string name="challenges">Những thách thức</string>
+    <string name="challenges_sub">Duy trì thói quen tập luyện để nhận thưởng!</string>
+
+    <string name="search_programs">Tìm kiếm chương trình…</string>
+    <string name="search_exercises">Tìm kiếm bài tập…</string>
+    <string name="search_trainers">Tìm kiếm huấn luyện viên…</string>
+    <string name="tab_programs">Chương trình</string>
+    <string name="tab_exercises">Bài tập</string>
+    <string name="tab_trainers">Huấn luyện viên</string>
+    <string name="popular">Chương trình phổ biến</string>
+    <string name="recommended">Đề xuất cho bạn</string>
+    <string name="top_picks">Lựa chọn hàng đầu</string>
+    <string name="new_trainer_programs">Chương trình huấn luyện viên mới</string>
+
+    <string name="today_none">Hôm nay không có buổi tập</string>
+    <string name="start_new_sub">Thêm bài tập và bắt đầu ghi lại</string>
+    <string name="find_plan">Tìm một kế hoạch</string>
+    <string name="find_plan_sub">Tập luyện theo kế hoạch và đạt mục tiêu nhanh hơn.</string>
+    <string name="stats">Thống kê</string>
+    <string name="recovered">Đã phục hồi</string>
+    <string name="ring_recovered">100%\nĐã phục hồi</string>
+    <string name="weeks">tuần</string>
+
+    <string name="library_title">Thư viện của bạn</string>
+    <string name="chip_templates">Mẫu buổi tập</string>
+    <string name="chip_moves">Động tác</string>
+    <string name="recent">Gần đây</string>
+    <string name="create_program">Tạo chương trình</string>
+    <string name="favorites">Yêu thích</string>
+    <string name="zero_exercises">0 bài tập</string>
+
+    <string name="you">Bạn</string>
+    <string name="tab_overview">Tổng quan</string>
+    <string name="tab_measure">Số đo</string>
+    <string name="tab_photos">Ảnh</string>
+    <string name="recovery">Phục hồi cơ bắp</string>
+    <string name="recovery_sub">Xem cơ nào đã sẵn sàng để tập luyện</string>
+    <string name="no_data">Chưa có dữ liệu</string>
+
+    <string name="new_workout">Buổi tập mới</string>
+    <string name="exercise">Bài tập</string>
+    <string name="kg">kg</string>
+    <string name="reps">Số lần</string>
+    <string name="add_set">Thêm hiệp</string>
+    <string name="finish">Hoàn thành</string>
+    <string name="cancel">Hủy</string>
+    <string name="no_sets">Chưa có hiệp nào</string>
+    <string name="firebase_loading">Đang tải dữ liệu từ Firebase…</string>
+    <string name="firebase_retry">Thử lại</string>
+    <string name="firebase_load_error">Không tải được dữ liệu. Kiểm tra mạng rồi thử lại.</string>
+    <string name="firebase_save_error">Không lưu được hồ sơ. Vui lòng thử lại.</string>
+    <string name="auth_title">Đăng nhập Lyfta</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Mật khẩu</string>
+    <string name="auth_sign_in">Đăng nhập</string>
+    <string name="auth_register">Tạo tài khoản</string>
+    <string name="auth_reset">Quên mật khẩu?</string>
+    <string name="auth_sign_out">Đăng xuất</string>
+    <string name="auth_invalid_email">Nhập địa chỉ email hợp lệ.</string>
+    <string name="auth_weak_password">Dùng mật khẩu có ít nhất 6 ký tự.</string>
+    <string name="auth_required_password">Nhập mật khẩu.</string>
+    <string name="auth_sign_in_error">Không đăng nhập được. Kiểm tra email và mật khẩu.</string>
+    <string name="auth_register_error">Không tạo được tài khoản. Thử đăng nhập nếu bạn đã đăng ký email này.</string>
+    <string name="auth_network_error">Kết nối mạng có vấn đề. Vui lòng thử lại.</string>
+    <string name="auth_reset_sent">Nếu email đã đăng ký, bạn sẽ nhận được hướng dẫn đặt lại mật khẩu.</string>
+    <string name="auth_reset_error">Không gửi được yêu cầu đặt lại mật khẩu. Vui lòng thử lại.</string>
+    <string name="auth_import_title">Chuyển dữ liệu tập cũ?</string>
+    <string name="auth_import_message">Chuyển cân nặng đã lưu, bài tập yêu thích và lịch sử tập trên máy này lên Firebase cho tài khoản %1$s.</string>
+    <string name="auth_import">Chuyển dữ liệu</string>
+    <string name="auth_skip_import">Bỏ qua</string>
+</resources>
